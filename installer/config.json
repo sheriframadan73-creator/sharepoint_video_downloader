@@ -1,0 +1,38 @@
+﻿{
+    "settings": {
+        "default_output_dir": "./downloads",
+        "max_concurrent_downloads": 3,
+        "download_timeout": 300,
+        "retry_attempts": 3,
+        "headless_mode": false,
+        "enable_logging": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+    },
+    "video_formats": [
+        ".mp4",
+        ".webm",
+        ".avi",
+        ".mov",
+        ".wmv",
+        ".m3u8",
+        ".mkv",
+        ".flv"
+    ],
+    "extraction_methods": {
+        "dom_inspection": true,
+        "network_monitoring": true,
+        "page_source_analysis": true,
+        "iframe_analysis": true,
+        "data_attribute_extraction": true
+    },
+    "authentication": {
+        "wait_time": 5,
+        "max_retry_attempts": 3,
+        "alternative_selectors": [
+            "input[type='email']",
+            "input[name='username']",
+            "#username",
+            ".username"
+        ]
+    }
+}
